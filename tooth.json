@@ -6,7 +6,7 @@
     "info": {
         "name": "GMWhitelist",
         "description": "Blacklist Mod on Bedrock Dedicated Server",
-        "tags": [],
+        "tags": ["management"],
         "avatar_url": ""
     },
     "variants": [
